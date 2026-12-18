@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TPU Fancy Jacket - Black | ₹699</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f5f5f5;text-align:center}
+header{background:#000;color:#fff;padding:15px;font-size:22px;font-weight:bold}
+.card{background:#fff;margin:15px;padding:15px;border-radius:15px;box-shadow:0 2px 10px #ddd}
+img{width:100%;border-radius:12px}
+.price{font-size:24px;font-weight:bold;color:#e60000}
+.old{color:#888;text-decoration:line-through;font-size:16px}
+select{padding:10px;width:90%;margin:10px 0;font-size:16px;border-radius:8px}
+.btn{display:block;background:#25D366;color:#fff;padding:15px;margin:10px 0;border-radius:10px;text-decoration:none;font-size:18px;font-weight:bold}
+.btn2{background:#000}
+</style>
+</head>
+<body>
+
+<header>KASHIPUR FASHION</header>
+
+<div class="card">
+<img src="jacket.jpg">
+<h2>TPU Fancy Jacket</h2>
+<p>Colour: Black | Premium Kids' Puffer Jacket<br>Warm Fur Hood | Super Soft & Stylish</p>
+<p><span class="price">₹699</span> <span class="old">₹1299</span> <br>46% OFF | Free Delivery Kashipur me</p>
+
+<label>Size Chuno:</label><br>
+<select id="size">
+<option>Size 18</option>
+<option>Size 20</option>
+<option>Size 22</option>
+</select>
+
+<a class="btn" onclick="order()" href="#">WhatsApp Pe Order Karo</a>
+<a class="btn btn2" href="https://wa.me/916398265229?text=Hi! Mujhe TPU Fancy Jacket chahiye">Call / WhatsApp: 63982 65229</a>
+
+<p>Payment: UPI / Cash on Delivery<br>Delivery: 1-2 Din me</p>
+</div>
+
+<script>
+function order(){
+var s=document.getElementById("size").value;
+var msg="Hi! Mujhe order karna hai:%0AProduct: TPU Fancy Jacket (Black)%0ASize: "+s+"%0APrice: Rs.699%0AName:%0AAddress:";
+window.open("https://wa.me/916398265229?text="+msg);
+}
+</script>
+
+</body>
+</html>
